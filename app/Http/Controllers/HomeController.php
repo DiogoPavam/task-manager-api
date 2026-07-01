@@ -8,6 +8,9 @@ class HomeController extends Controller
 {
     public function index()
     {
-        return "Olá! Agora a resposta veio do HomeController.";
+        return response()->json([
+            'message' => 'Olá! Agora minha API está retornando JSON! 🎉',
+            'status' => 'success'
+        ]);
     }
 }
